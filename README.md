@@ -104,5 +104,5 @@ Python 3, requests, BeautifulSoup4
 ---
 
 ## Author
-**<Your Name>** | Datheon Internship Participant
-LinkedIn: <your-linkedin-url>
+**<Falak bano>** | Datheon Internship Participant
+LinkedIn: http//www.linkedin.com/in/falak-bano
