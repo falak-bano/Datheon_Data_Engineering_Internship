@@ -104,5 +104,5 @@ Python 3, requests, BeautifulSoup4
 ---
 
 ## Author
-**<Falak bano>** | Datheon Internship Participant
-LinkedIn: http//www.linkedin.com/in/falak-bano
+Falak Bano| Datheon Internship Participant
+LinkedIn: https://www.linkedin.com/in/falak-bano
